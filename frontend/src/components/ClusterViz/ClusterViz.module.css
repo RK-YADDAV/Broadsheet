@@ -1,0 +1,244 @@
+.wrap {}
+
+.pillarsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0;
+  margin-top: 8px;
+}
+
+.pillar {
+  padding: 18px 16px;
+  border: 1px solid var(--rule);
+  border-right: none;
+  position: relative;
+}
+
+.pillar:last-child {
+  border-right: 1px solid var(--rule);
+}
+
+.pillarTopRule {
+  height: 4px;
+  margin-bottom: 12px;
+}
+
+.pillarHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.pillarNum {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.pillarCount {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  color: var(--ink-dim);
+  letter-spacing: 0.06em;
+  border: 1px solid var(--rule);
+  padding: 2px 6px;
+}
+
+.stanceTitle {
+  font-family: var(--f-display);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+.metaRow {
+  margin-bottom: 10px;
+}
+
+.toneBadge {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  padding: 2px 6px;
+  display: inline-block;
+}
+
+.entitiesBlock {
+  margin-bottom: 10px;
+}
+
+.metaLabel {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  color: var(--ink-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.entityTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.entityTag {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  background: var(--paper-dark, #f4eee3);
+  border: 1px solid var(--rule-light);
+  padding: 2px 5px;
+  color: var(--ink-soft);
+}
+
+.publishersRow {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  color: var(--ink-soft);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.publishersList {
+  font-weight: 600;
+  color: var(--ink);
+  margin-left: 4px;
+}
+
+.divRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0;
+  border-top: 1px solid var(--rule-light);
+  border-bottom: 1px solid var(--rule-light);
+  margin-bottom: 12px;
+}
+
+.divLabel {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  color: var(--ink-dim);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.divTrack {
+  flex: 1;
+  height: 3px;
+  background: var(--rule-light);
+  overflow: hidden;
+}
+
+.divFill {
+  height: 100%;
+  background: var(--pillar-color, #7a6f63);
+}
+
+.divVal {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.articlesSection {
+  margin-top: 12px;
+}
+
+.articlesHeader {
+  font-family: var(--f-mono);
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+
+.articlesList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.articleCard {
+  display: block;
+  padding: 8px 10px;
+  background: var(--paper, #faf6ee);
+  border: 1px solid var(--rule-light);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.articleCard:hover {
+  border-color: var(--pillar-color, var(--ink));
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.artTitleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.artTitle {
+  font-family: var(--f-display);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.extIcon {
+  font-size: 10px;
+  color: var(--ink-dim);
+}
+
+.artMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--f-mono);
+  font-size: 9px;
+  color: var(--ink-dim);
+  margin-bottom: 4px;
+}
+
+.artSource {
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.artTone {
+  color: var(--ink-dim);
+}
+
+.artExcerpt {
+  font-family: var(--f-body);
+  font-size: 10px;
+  color: var(--ink-dim);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.noiseNote {
+  font-family: var(--f-mono);
+  font-size: 10px;
+  color: var(--ink-dim);
+  letter-spacing: 0.08em;
+  margin-top: 10px;
+}
